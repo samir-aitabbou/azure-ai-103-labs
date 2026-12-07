@@ -1,10 +1,10 @@
 # Azure AI Engineer — AI-103 hands-on labs
 
-![Azure](https://img.shields.io/badge/Microsoft_Azure-AI_Foundry-0078D4?logo=microsoftazure&logoColor=white)
+![Azure](https://img.shields.io/badge/Azure-AI_Foundry-0078D4)
 ![Python](https://img.shields.io/badge/Python-3.x-3776AB?logo=python&logoColor=white)
-![Exam](https://img.shields.io/badge/Exam-AI--103-5C2D91)
+![Exam](https://img.shields.io/badge/Exam-AI_103-5C2D91)
 ![Auth](https://img.shields.io/badge/Auth-Microsoft_Entra_ID-0A7E3E)
-![Status](https://img.shields.io/badge/Training-completed-success)
+![Status](https://img.shields.io/badge/Training-completed-2EA44F)
 
 Hands-on work done while preparing the Microsoft **AI-103 — Azure AI Apps and Agents Developer Associate** exam:
 every lab of the official learning paths, completed and run on a real Azure subscription, with my notes,
