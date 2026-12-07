@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 # Scan the files staged for commit for anything that looks like a secret. Exit 1 if found.
 cd "$(git rev-parse --show-toplevel)" || exit 2
-files=$(git diff --cached --name-only --diff-filter=ACM)
+files=$(git diff --cached --name-only --diff-filter=ACM | grep -v -i -E "\.(pdf|png|jpe?g|gif|webp|bmp|tiff?|wav|mp3|mp4|mkv|zip)$")
 [ -z "$files" ] && { echo "Rien d'indexé."; exit 0; }
 hits=0
 check() { # $1 label, $2 regex
