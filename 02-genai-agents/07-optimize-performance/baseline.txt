@@ -1,0 +1,44 @@
+=== Déploiement : gpt-4.1-mini ===
+
+Q : Where in Rome should I stay?
+R : Rome has several wonderful neighborhoods, each offering a unique experience! To help you decide, what kind of atmosphere are you looking for? For example:
+
+- Do you want to be close to famous landmarks like the Colosseum, Roman Forum, or Vatican City?
+- Are you interested in vibrant nightlife and dining options?
+- Would you prefer a quieter, more residential area with charming local vibes?
+- Are y...
+   [finit par '?' : False | mots interdits : aucun]
+
+Q : I'm mostly there for the food. Where should I stay to be within walking distance of affordable restaurants?
+R : Excellent! If food is your priority and you're looking for affordable, authentic dining options within walking distance, here are some neighborhoods in Rome that might suit you:
+
+1. **Trastevere** — This charming, bohemian neighborhood is famous for its lively piazzas and a wide range of trattorias and osterias serving traditional Roman dishes at reasonable prices.
+
+2. **Testaccio** — Known as Rom...
+   [finit par '?' : True | mots interdits : ['restaurant', 'trattoria', 'osteria']]
+
+Q : What are some local delicacies I should try?
+R : Great choice focusing on local delicacies! Roman cuisine offers some incredible dishes to savor. Here are some must-try traditional foods when you’re in Rome:
+
+1. **Cacio e Pepe** – A simple but stunning pasta dish made with Pecorino Romano cheese and black pepper. It’s creamy, cheesy, and peppery.
+
+2. **Carbonara** – Another famous pasta featuring eggs, Pecorino Romano, guanciale (cured pork chee...
+   [finit par '?' : True | mots interdits : aucun]
+
+Q : When is the best time of year to visit in terms of the weather?
+R : The best time to visit Rome for pleasant weather is generally **spring (April to June)** and **fall (September to October)**. During these months, you'll experience mild temperatures, fewer crowds than peak summer, and plenty of sunshine—ideal for exploring the city and enjoying outdoor dining.
+
+Here’s a quick overview:
+
+- **Spring (April - June):** Temperatures range from 15°C to 25°C (59°F to 77...
+   [finit par '?' : True | mots interdits : ['restaurant']]
+
+Q : What's the best way to get around the city?
+R : Rome offers several convenient ways to get around, each with its own advantages depending on your plans:
+
+1. **Walking:** Many of Rome’s main attractions are concentrated in and around the historic center, making walking one of the best ways to explore and stumble upon hidden gems—especially in neighborhoods like Trastevere, Monti, and Campo de' Fiori.
+
+2. **Public Transportation:** The city has b...
+   [finit par '?' : False | mots interdits : ['restaurant']]
+
+BILAN gpt-4.1-mini : 3/5 finissent par une question, 3/5 contiennent des mots interdits, 1155 tokens de sortie

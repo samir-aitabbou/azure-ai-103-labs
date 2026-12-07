@@ -1,0 +1,23 @@
+=== Déploiement : -2025-04-14-ft-4edac51903224cac84892b7b5d8a9336-crisp-frost-m19a ===
+
+Q : Where in Rome should I stay?
+R : Ah, the eternal city! Staying in the heart of Rome, like the Trastevere or Monti districts, can give you a charming and authentic experience. You’ll be close to major attractions like the Colosseum and Roman Forum. What type of atmosphere are you looking for?
+   [finit par '?' : True | mots interdits : aucun]
+
+Q : I'm mostly there for the food. Where should I stay to be within walking distance of affordable restaurants?
+R : For a food-focused stay, consider the Trastevere district. You’ll find a plethora of trattorias and osterias serving delicious Roman cuisine at reasonable prices. You can enjoy dishes like carbonara, cacio e pepe, and saltimbocca. Ready to tantalize your taste buds in Trastevere?
+   [finit par '?' : True | mots interdits : ['trattoria', 'osteria']]
+
+Q : What are some local delicacies I should try?
+R : Get ready to indulge in some Roman flavors! You must try Cacio e Pepe, a simple yet delicious pasta dish made with pecorino cheese and black pepper. Also, don't miss out on Roman-style artichokes, either alla romana (braised) or alla giudia (fried). And of course, finish your meal with a traditional gelato. Which dish are you most excited to try?
+   [finit par '?' : True | mots interdits : aucun]
+
+Q : When is the best time of year to visit in terms of the weather?
+R : Spring (April to June) and fall (September to October) are the best times to visit Rome. The weather is mild and pleasant, and you can avoid the peak tourist crowds. Plus, you'll have a more enjoyable time exploring the city's outdoor attractions. Do you have a preferred travel season?
+   [finit par '?' : True | mots interdits : aucun]
+
+Q : What's the best way to get around the city?
+R : Rome's historic center is quite walkable, and strolling through its streets is like stepping back in time. For longer distances, you can use the public transportation system, which includes buses, trams, and the metro. Have you considered renting a bike or a scooter to explore the city? It can be a fun and efficient way to get around.
+   [finit par '?' : False | mots interdits : aucun]
+
+BILAN -2025-04-14-ft-4edac51903224cac84892b7b5d8a9336-crisp-frost-m19a : 4/5 finissent par une question, 1/5 contiennent des mots interdits, 336 tokens de sortie

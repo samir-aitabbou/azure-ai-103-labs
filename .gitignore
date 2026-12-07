@@ -1,0 +1,40 @@
+# ---- Secrets: never commit (a .env.example sits next to each .env) ----
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.pfx
+.azure/
+
+# ---- Projects published in their own repositories (linked in README) ----
+/projet/
+/realtime-voice-agent-azure/
+/multilingual-messenger-azure/
+/claims-vision-azure/
+
+# ---- Virtual environments & caches ----
+venv*/
+.venv/
+labenv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+*.egg-info/
+.ipynb_checkpoints/
+node_modules/
+
+# ---- Archives ----
+*.zip
+*.tar
+*.tar.gz
+*.tgz
+*.7z
+
+# ---- Editors / OS ----
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
